@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+</head>
+
+<body>
+
+    <div class="main">
+        <div class="game">
+
+            <h1 class="title">Tic Tac Toe</h1>
+            <p class="subtitle">SIMPLE GAME, ENDLESS FUN</p>
+
+            <div class="compete_board">
+
+                <div class="playerX">
+                    <div class="circle-1">
+                        <i class="fa-solid fa-xmark icon-x"></i>
+                    </div>
+                    <p>Player X</p>
+                </div>
+
+                <div class="vs">VS</div>
+
+                <div class="playerO">
+                    <div class="circle-2">
+                        <i class="fa-regular fa-circle icon-o"></i>
+                    </div>
+                    <p>Player O</p>
+                </div>
+
+            </div>
+
+            <div class="game_board">
+
+                <div class="cell top-left" onclick="handleClick(this)"></div>
+                <div class="cell top" onclick="handleClick(this)"></div>
+                <div class="cell top-right" onclick="handleClick(this)"></div>
+
+                <div class="cell" onclick="handleClick(this)"></div>
+                <div class="cell" onclick="handleClick(this)"></div>
+                <div class="cell" onclick="handleClick(this)"></div>
+
+                <div class="cell bottom-left" onclick="handleClick(this)"></div>
+                <div class="cell bottom" onclick="handleClick(this)"></div>
+                <div class="cell bottom-right" onclick="handleClick(this)"></div>
+
+                <div class="win-line" id="winLine"></div>
+
+            </div>
+
+            <div class="win_board hidden">
+
+                <div class="trophy_box">
+                    <i class="fa-solid fa-trophy trophy"></i>
+                </div>
+
+                <div class="winner_text">
+                    <h2 id="winner">PLAYER X WINS!</h2>
+                    <p>Great game!</p>
+                </div>
+            </div>
+
+            <button class="play-btn" onclick="resetGame()">
+                PLAY AGAIN
+            </button>
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
